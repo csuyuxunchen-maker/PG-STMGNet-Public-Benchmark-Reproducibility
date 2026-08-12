@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these reproducibility materials, please cite the accompanying manuscript and the original public datasets."
+title: "PG-STMGNet Public Benchmark Access & Reproducibility Materials"
+type: dataset
+version: 1.0.0
+date-released: 2026-08-12
+authors:
+  - family-names: Zhao
+    given-names: Hongxin
+    affiliation: "Department of Physical Education, Zhejiang University of Water Resources and Electric Power, Hangzhou 310018, China"
+  - family-names: Liu
+    given-names: Xiangyu
+    affiliation: "Department of Physical Education, Zhejiang University of Water Resources and Electric Power, Hangzhou 310018, China"
+  - family-names: Gu
+    given-names: Lingya
+    affiliation: "Student Affairs Office, Huzhou Sports School, Huzhou 313000, China"
+keywords:
+  - Taekwondo action recognition
+  - Skeleton graph
+  - Mamba
+  - NTU RGB+D
+  - TUHAD
+  - Reproducibility

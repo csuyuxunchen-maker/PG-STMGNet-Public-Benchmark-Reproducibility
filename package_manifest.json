@@ -1,0 +1,15 @@
+{
+  "package_name": "PG-STMGNet Public Dataset Access & Reproducibility Package",
+  "prepared_date": "2026-08-12",
+  "raw_third_party_data_included": false,
+  "reason": "NTU redistribution is prohibited without permission; TUHAD dataset-specific redistribution rights not explicit in accessible record.",
+  "datasets": [
+    "NTU RGB+D 60",
+    "NTU RGB+D 120",
+    "TUHAD"
+  ],
+  "manuscript_public_benchmark_results_status": "transcribed from manuscript; not independently verified",
+  "repository_target": "GitHub public repository",
+  "recommended_repository_name": "PG-STMGNet-Public-Benchmark-Reproducibility",
+  "version": "1.0.0"
+}
